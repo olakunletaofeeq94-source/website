@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CW Real Estate | Lagos Luxury Properties</title>
+    <title>CW Real Estate | Luxury Lagos Properties</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -17,13 +17,15 @@
         .text-gold { color: var(--gold); }
         .bg-gold { background-color: var(--gold); }
         .bg-navy { background-color: var(--navy); }
+        .social-icon { transition: all 0.3s ease; }
+        .social-icon:hover { color: var(--gold); transform: translateY(-3px); }
     </style>
 </head>
-<body class="bg-gray-50">
+<body class="bg-gray-50 text-slate-900">
 
     <nav class="sticky top-0 z-50 bg-white border-b border-gray-100 px-6 py-4 flex justify-between items-center shadow-md">
         <div class="brand text-xl font-bold cursor-pointer text-[#1A2B48]" onclick="showPage('home')">
-            CW <span class="text-gold uppercase">Real Estate</span>
+            CW <span class="text-gold uppercase text-2xl tracking-tighter">Real Estate</span>
         </div>
         <div class="hidden md:flex space-x-8 font-semibold text-[10px] uppercase tracking-widest">
             <a href="javascript:void(0)" onclick="showPage('home')" class="hover:text-gold transition">Home</a>
@@ -31,7 +33,9 @@
             <a href="javascript:void(0)" onclick="showPage('about')" class="hover:text-gold transition">About Us</a>
             <a href="javascript:void(0)" onclick="showPage('contact')" class="hover:text-gold transition">Contact</a>
         </div>
-        <a href="https://wa.me/234XXXXXXXXXX" class="bg-navy text-white px-5 py-2 rounded-sm text-xs font-bold uppercase hover:bg-slate-800 transition">Chat on WhatsApp</a>
+        <div class="flex items-center space-x-4">
+             <a href="https://wa.me/234XXXXXXXXXX" class="bg-navy text-white px-5 py-2 rounded-sm text-xs font-bold uppercase hover:bg-slate-800 transition">Get Started</a>
+        </div>
     </nav>
 
     <main id="home" class="page-section active">
@@ -39,17 +43,17 @@
             <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920" class="absolute inset-0 w-full h-full object-cover brightness-[0.3]">
             <div class="relative z-10 px-4">
                 <h1 class="text-5xl md:text-7xl font-bold mb-6">Find Your Masterpiece</h1>
-                <p class="text-lg md:text-2xl mb-10 font-light max-w-2xl mx-auto">Lagos' most exclusive properties in Ikoyi, Lekki, and Beyond.</p>
-                <button onclick="showPage('listings')" class="bg-gold px-12 py-4 font-bold uppercase tracking-widest hover:scale-105 transition transform">View 20+ Listings</button>
+                <p class="text-lg md:text-2xl mb-10 font-light max-w-2xl mx-auto">Luxury living curated for the elite in Lagos.</p>
+                <button onclick="showPage('listings')" class="bg-gold px-12 py-4 font-bold uppercase tracking-widest hover:scale-105 transition transform">Browse 20+ Listings</button>
             </div>
         </section>
 
         <section class="max-w-5xl mx-auto -mt-12 relative z-20 px-4">
-            <div class="bg-white p-4 shadow-2xl grid grid-cols-1 md:grid-cols-4 gap-4">
-                <select id="h-loc" class="p-3 border border-gray-100 outline-none"><option value="">All Locations</option><option>Ikoyi</option><option>Lekki</option><option>Victoria Island</option></select>
-                <select id="h-type" class="p-3 border border-gray-100 outline-none"><option value="">Property Type</option><option>Duplex</option><option>Apartment</option></select>
-                <select id="h-price" class="p-3 border border-gray-100 outline-none"><option value="999">Price Range</option><option value="200">Under ₦200M</option><option value="500">Under ₦500M</option></select>
-                <button onclick="applyHomeFilter()" class="bg-navy text-white font-bold uppercase tracking-widest hover:bg-gold transition">Search</button>
+            <div class="bg-white p-6 shadow-2xl grid grid-cols-1 md:grid-cols-4 gap-4 rounded-sm border-t-4 border-gold">
+                <select id="h-loc" class="p-3 bg-gray-50 border border-gray-100 outline-none"><option value="">All Locations</option><option>Ikoyi</option><option>Lekki</option><option>Victoria Island</option></select>
+                <select id="h-type" class="p-3 bg-gray-50 border border-gray-100 outline-none"><option value="">Property Type</option><option>Duplex</option><option>Apartment</option></select>
+                <select id="h-price" class="p-3 bg-gray-50 border border-gray-100 outline-none"><option value="999">Price Range</option><option value="200">Under ₦200M</option><option value="500">Under ₦500M</option></select>
+                <button onclick="applyHomeFilter()" class="bg-navy text-white font-bold uppercase tracking-widest hover:bg-gold transition">Search Now</button>
             </div>
         </section>
 
@@ -103,7 +107,7 @@
                 <input type="email" placeholder="Email Address" class="p-4 bg-gray-50 border outline-none focus:border-gold">
                 <input type="tel" placeholder="Phone Number" class="p-4 bg-gray-50 border outline-none focus:border-gold md:col-span-2">
                 <textarea placeholder="Message" rows="5" class="p-4 bg-gray-50 border outline-none focus:border-gold md:col-span-2"></textarea>
-                <button type="button" onclick="alert('Thank you! An agent will contact you shortly.')" class="md:col-span-2 bg-navy text-white py-4 font-bold uppercase hover:bg-gold transition">Send Message</button>
+                <button type="button" onclick="alert('Inquiry Sent!')" class="md:col-span-2 bg-navy text-white py-4 font-bold uppercase hover:bg-gold transition">Send Message</button>
             </form>
         </div>
     </main>
@@ -111,6 +115,31 @@
     <a href="https://wa.me/234XXXXXXXXXX" class="fixed bottom-10 right-10 bg-[#25D366] text-white p-5 rounded-full shadow-2xl hover:scale-110 transition-transform z-50">
         <i class="fab fa-whatsapp text-3xl"></i>
     </a>
+
+    <footer class="bg-navy text-white py-20 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left items-center">
+            <div>
+                <h2 class="text-2xl font-bold mb-4 uppercase brand">CW <span class="text-gold">Real Estate</span></h2>
+                <p class="text-gray-400 text-sm">Lagos' Premier Agency for High-Value Assets.</p>
+            </div>
+            
+            <div class="text-sm space-y-2">
+                <p><i class="fas fa-map-marker-alt text-gold mr-2"></i> Lekki Phase 1, Lagos, Nigeria</p>
+                <p><i class="fas fa-phone text-gold mr-2"></i> +234 800 000 0000</p>
+                <p><i class="fas fa-envelope text-gold mr-2"></i> info@cwrealestate.com</p>
+            </div>
+
+            <div class="flex justify-center md:justify-end space-x-6 text-2xl">
+                <a href="https://facebook.com" target="_blank" class="social-icon"><i class="fab fa-facebook"></i></a>
+                <a href="https://instagram.com" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="https://tiktok.com" target="_blank" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                <a href="https://linkedin.com" target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-gray-700 text-gray-500 text-xs tracking-widest uppercase">
+            &copy; 2026 CW Real Estate. All Rights Reserved.
+        </div>
+    </footer>
 
     <script>
         const locations = ["Ikoyi", "Lekki Phase 1", "Victoria Island", "Banana Island", "Chevron", "Osapa London"];
@@ -122,10 +151,9 @@
             "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
         ];
 
-        // 1. Generate 20 Properties
         const db = [];
         for (let i = 1; i <= 20; i++) {
-            const priceVal = Math.floor(Math.random() * 800) + 100; // 100M to 900M
+            const priceVal = Math.floor(Math.random() * 800) + 100;
             db.push({
                 id: i,
                 title: `${types[i % 4]} in ${locations[i % 6]}`,
@@ -133,79 +161,53 @@
                 price: priceVal * 1000000,
                 priceText: `₦${priceVal.toLocaleString()}M`,
                 img: `${imgs[i % 4]}?sig=${i}&auto=format&fit=crop&w=800&q=80`,
-                beds: Math.floor(Math.random() * 3) + 3,
-                baths: 5,
-                size: "450 sqm",
-                desc: "A premium luxury residence featuring smart home automation, Olympic-sized swimming pool, fully fitted Italian kitchen, and 24/7 world-class security. Located in a prime residential hub of Lagos."
+                beds: 5, baths: 5, size: "450 sqm",
+                desc: "A world-class residence in a high-brow neighborhood. Features automated systems, infinity pool, and top-tier security."
             });
         }
 
-        // 2. Navigation
         function showPage(id) {
             document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
             document.getElementById(id).classList.add('active');
             window.scrollTo(0, 0);
         }
 
-        // 3. Render Cards
         function render(targetId, data) {
             const container = document.getElementById(targetId);
             container.innerHTML = data.map(p => `
                 <div class="bg-white shadow-lg overflow-hidden border-b-4 border-transparent hover:border-gold transition group cursor-pointer" onclick="viewDetails(${p.id})">
                     <div class="h-64 overflow-hidden relative">
                         <img src="${p.img}" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
-                        <div class="absolute top-4 right-4 bg-navy text-white text-[10px] px-3 py-1 font-bold">FOR SALE</div>
                     </div>
                     <div class="p-6">
-                        <h3 class="font-bold text-lg mb-1 uppercase truncate">${p.title}</h3>
+                        <h3 class="font-bold text-lg mb-1 uppercase">${p.title}</h3>
                         <p class="text-xs text-gray-400 mb-4"><i class="fas fa-map-marker-alt text-gold"></i> ${p.loc}, Lagos</p>
                         <p class="text-2xl font-bold text-navy mb-4">${p.priceText}</p>
-                        <div class="flex gap-4 border-t pt-4 text-[10px] font-bold text-gray-500 uppercase">
-                            <span><i class="fas fa-bed text-gold"></i> ${p.beds} Beds</span>
-                            <span><i class="fas fa-bath text-gold"></i> ${p.baths} Baths</span>
-                        </div>
+                        <button class="w-full border py-2 text-[10px] font-bold uppercase tracking-widest group-hover:bg-navy group-hover:text-white transition">View Property</button>
                     </div>
                 </div>
             `).join('');
         }
 
-        // 4. View Details
         function viewDetails(id) {
             const p = db.find(x => x.id === id);
             document.getElementById('detailsInjected').innerHTML = `
-                <button onclick="showPage('listings')" class="mb-8 font-bold text-xs uppercase text-gold">← Back to Collection</button>
+                <button onclick="showPage('listings')" class="mb-8 font-bold text-xs uppercase text-gold">← Back to Listings</button>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <img src="${p.img}" class="w-full h-[500px] object-cover rounded shadow-2xl">
                     <div>
-                        <img src="${p.img}" class="w-full h-[500px] object-cover rounded shadow-2xl mb-4">
-                        <div class="grid grid-cols-4 gap-2">
-                            <img src="${p.img}&1" class="h-20 w-full object-cover opacity-60">
-                            <img src="${p.img}&2" class="h-20 w-full object-cover opacity-60">
-                            <img src="${p.img}&3" class="h-20 w-full object-cover opacity-60">
-                            <img src="${p.img}&4" class="h-20 w-full object-cover opacity-60">
-                        </div>
-                    </div>
-                    <div>
-                        <h1 class="text-4xl font-bold mb-4 uppercase leading-tight">${p.title}</h1>
+                        <h1 class="text-4xl font-bold mb-4 uppercase">${p.title}</h1>
                         <p class="text-3xl font-bold text-gold mb-8">${p.priceText}</p>
-                        <div class="grid grid-cols-2 gap-4 mb-8 text-sm">
-                            <div class="p-4 bg-white border shadow-sm uppercase"><p class="text-gray-400 text-[10px]">Land Area</p><b>${p.size}</b></div>
-                            <div class="p-4 bg-white border shadow-sm uppercase"><p class="text-gray-400 text-[10px]">Title</p><b>C of O</b></div>
-                        </div>
                         <p class="text-gray-600 leading-relaxed mb-10">${p.desc}</p>
-                        <button onclick="showPage('contact')" class="w-full bg-navy text-white py-5 font-bold uppercase tracking-widest hover:bg-gold transition">Schedule Private Viewing</button>
+                        <button onclick="showPage('contact')" class="w-full bg-navy text-white py-5 font-bold uppercase tracking-widest hover:bg-gold transition">Inquire Now</button>
                     </div>
-                </div>
-                <div class="mt-16 h-80 bg-gray-200 rounded flex items-center justify-center italic text-gray-400">
-                    
                 </div>
             `;
             showPage('details');
         }
 
-        // 5. Filters
         function filterProperties(max) {
             if(max === 'all') render('mainGrid', db);
-            else if(max === '1000') render('mainGrid', db.filter(x => x.price >= 500000000));
             else render('mainGrid', db.filter(x => x.price <= max * 1000000));
         }
 
@@ -214,7 +216,6 @@
             filterProperties(document.getElementById('h-price').value);
         }
 
-        // Initial Load
         render('homePreview', db.slice(0, 3));
         render('mainGrid', db);
     </script>
